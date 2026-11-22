@@ -302,22 +302,6 @@ Desarrollado con **Python 3.13.9** (Anaconda) en Jupyter. Librerías principales
 - **MLP**: por limitaciones de tiempo y cómputo, su entrenamiento no llegó a estabilizarse del todo.
 
 Como trabajo futuro se propone validar el sistema con datos reales que incluyan información de comportamiento del cliente y del producto, y usar costes de acción diferenciados por segmento de riesgo.
-
----
-
-## Documentación adicional
-
-La memoria completa del TFM no se publica. [`docs/RESUMEN_TFM.md`](docs/RESUMEN_TFM.md) recoge su contenido de forma resumida pero detallada: motivación, estado del arte, decisiones de preprocesado, comportamiento de cada modelo, discusión SHAP, modelo económico, conclusiones y referencias.
-
----
-
-## Cita
-
-```bibtex
-@mastersthesis{quintas2026devoluciones,
-  author = {Quintas P{\'e}rez, Marcos},
-  title  = {Detecci{\'o}n de pedidos con alta probabilidad de devoluci{\'o}n y aplicaci{\'o}n de medidas preventivas},
-  school = {Universidad Internacional de Valencia (VIU)},
   type   = {Trabajo Fin de M{\'a}ster, M{\'a}ster Universitario en Inteligencia Artificial},
   year   = {2026},
   month  = {sep}
