@@ -13,11 +13,5 @@ env/
 .ipynb_checkpoints/
 
 # Sistema / IDE
-.DS_Store
 Thumbs.db
 .vscode/
-.idea/
-
-# Memoria del TFM (no pública)
-memoria/
-TFM_*.pdf
